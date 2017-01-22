@@ -1,13 +1,20 @@
-# spring framework 기본을 되짚기
+# springframework 의 기본 되돌아보기
 
-## 서브주제 적어보기
+## 하위주제
+> springframework
+
+### Spring Framework
+
+ - 왜 springframework 인가?
 
 ### DI
- 
+> Dependency Injection
+
  - di 란 무엇인가?
  - 사용 예는?
  - 사용해서 얻는 이점?
 
 ### IOC
+> Inversion Of Container
 
  - ioc 란 무엇인가?
