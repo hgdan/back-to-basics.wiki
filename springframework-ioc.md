@@ -1,3 +1,3 @@
 # springframework IOC
 
-## ioc 란 무엇인가?
+## 1. ioc 란 무엇인가?
