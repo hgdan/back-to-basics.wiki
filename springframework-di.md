@@ -1,1 +1,1 @@
-# springframework/di
+# springframework DI
