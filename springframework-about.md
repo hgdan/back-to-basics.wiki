@@ -17,5 +17,5 @@
  	+ **loose coupling** == **낮은 결합도**
  - **스프링프레임워크** 내부적으로 다양한 디자인패턴을 적용해 구현되어 있어서 자연스럽게 디자인패턴에 녹아들 수 있게된다.
  	+ GoF의 `Proxy`, `Singleton`, `Template Method` 등 [(참고)](http://www.speakingcs.com/2016/04/what-are-design-patterns-which-used-in.html)
- - `AOP` 주된 비니지스 로직으로부터 독립적으로 어떠한 기능을 지원하거나 적용할 수 있도록 한다. 
+ - `AOP`는 주된 비니지스 로직으로부터 독립적으로 어떠한 기능을 지원하거나 적용할 수 있도록 한다. 
  	+ 비선언적 트랜잭션을 예로들 수 있다. `AOP` 기반의 트랜잭션 관리는 작성한 코드에 거의 영향을 끼치지 않으면서 트랜잭션을 관리할 수 있게한다. (using `@Transcational`)
